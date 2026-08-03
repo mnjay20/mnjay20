@@ -1,7 +1,7 @@
 <div align="center">
 
 # 👋 Hi, I'm **Jay**
-### 🎓 Computer Science student passionate about Data Structures & Algorithms, AI, and Software Development
+### 🎓 Computer Science student passionate about Software Development and GenAI
 
 </div>
 
